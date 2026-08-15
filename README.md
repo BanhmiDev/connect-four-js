@@ -1,3 +1,5 @@
+
+
 Connect Four JS
 ===============
 Minimax and Alpha-Beta Pruning principles implemented in JavaScript.
@@ -6,8 +8,8 @@ Minimax and Alpha-Beta Pruning principles implemented in JavaScript.
 [![](https://www.gimu.org/connect-four-js/screenshot.png)](https://www.gimu.org/connect-four-js)
 
 ## Running
-Pure JavaScript and jQuery implementations are located in the `src` directory.                                    
-This directory is additionally categorized in `minimax` and `alphabeta` folders.
+Pure JavaScript and jQuery implementations are located in the `plain` and `jQuery` directories.
+These directories are additionally categorized in `minimax` and `alphabeta` folders.
 
 ## Demo
 Latest build available [here](https://www.gimu.org/connect-four-js).
